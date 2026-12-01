@@ -1,0 +1,6 @@
+# compiled binaries & outputs
+output/
+*.exe
+*.out
+programa
+string_estudio
